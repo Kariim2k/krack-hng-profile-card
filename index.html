@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krack's Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <article data-testid="test-profile-card" class="card">
+
+        <figure class="avatar-section">
+            <img src="./assets/Kareem.JPG" alt="Profile picture of Kareem" data-testid="test-user-avatar" />
+        </figure>
+
+        <div class="content">
+
+            <header>
+                <h2 data-testid="test-user-name">Kareem O. Balogun</h2>
+            </header>
+
+            <p data-testid="test-user-bio">
+                Passionate about anything related to technology, hoping to one day build my own app that will solve real
+                life problems and make loads of benjamins 💵 from it.
+                I am also a diehard Arsenal fan, broken so many times by them but here i am still alive and hoping i can
+                finally celebrate a big trophy with this team.
+            </p>
+
+            <div class="time">
+                <span>Current Time:</span>
+                <span data-testid="test-user-time" id="msTime"></span>
+                <br>
+                <small id="readableTime"></small>
+            </div>
+
+            <nav>
+                <ul data-testid="test-user-social-links" class="socials">
+                    <li>
+                        <a href="https://x.com/karrkrack?s=21" target="_blank" rel="noopener noreferrer"
+                            data-testid="test-user-social-twitter">Twitter</a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/Kariim2k" target="_blank" rel="noopener noreferrer"
+                            data-testid="test-user-social-github">GitHub</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <section>
+                <h3>Hobbies</h3>
+                <ul data-testid="test-user-hobbies">
+                    <li>Gaming</li>
+                    <li>Football</li>
+                    <li>Coding</li>
+                    <li>Reading</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Dislikes</h3>
+                <ul data-testid="test-user-dislikes">
+                    <li>Low ping</li>
+                    <li>Unnecessary Noise</li>
+                    <li>Loud eaters</li>
+                </ul>
+            </section>
+
+        </div>
+
+    </article>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
